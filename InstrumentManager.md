@@ -1,10 +1,9 @@
 _This page contains the documentation on the InstrumentManager and how to subclass them for custom use._
 
-# InstrumentManager
 
 The InstrumentManager class contains the basic functionality to communicate with instruments in an object oriented manner. The class communicates with instruments using the VISA interface (For non-VISA interfaced instruments see [Subclassing](https://github.com/DataCQProject/InstrumentServer/wiki/_new#subclassing). 
 
-
+# Relavent Methods and Properties
 ## Constructor
 
 `InstrumentManager(name: str, connection: str, driver: dict[dict], logger: Logging.logger)` 
@@ -41,6 +40,6 @@ Queries and returns current value of Quantity manager with name `quantity`.
 Sets the value of the Quantity manager with name `quantity` to `value`.
 
 
-## Subclassing
+# Subclassing
 
 The class, as-is, can communicate with (most) instruments that support the VISA interface. 
