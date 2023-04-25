@@ -1,0 +1,46 @@
+_This page contains the documentation on the InstrumentManager and how to subclass them for custom use._
+
+# InstrumentManager
+
+The InstrumentManager class contains the basic functionality to communicate with instruments in an object oriented manner. The class communicates with instruments using the VISA interface (For non-VISA interfaced instruments see [Subclassing](https://github.com/DataCQProject/InstrumentServer/wiki/_new#subclassing). 
+
+
+## Constructor
+
+`InstrumentManager(name: str, connection: str, driver: dict[dict], logger: Logging.logger)` 
+* `name`: Name that the InstrumentManager is referred to in the InstrumentServer
+* `connection`: VISA style connection string (for Non-VISA interfaced instruments, can be `None`)
+* `driver`: Driver dictionary containing all settings and quantity information
+* `logger`: [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects) 
+
+## Properties
+`quantities -> dict[str, QuantitityManager]` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Returns a dictionary with quantity name as the key and corresponding QuantityManager as the value.
+
+## Public Methods
+
+`write(msg: str) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sends a string message to the instrument.
+
+`read() -> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Returns instrument output.
+
+`ask(msg: str) -> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sends a string message to the instrument and returns instrument output.
+
+`get_value(quantity: str) -> obj` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Queries and returns current value of Quantity manager with name `quantity`.
+
+`set_value(quantity: str, value: obj)` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sets the value of the Quantity manager with name `quantity` to `value`.
+
+
+## Subclassing
+
+The class, as-is, can communicate with (most) instruments that support the VISA interface. 
