@@ -10,7 +10,9 @@ _The wiki section of this repository contains the user documentation for the Ins
 &nbsp; 
 3a. Drivers \
 &nbsp; 
-3b. [InstrumentManager](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager)
+3b. [InstrumentManager](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager) \
+&nbsp; 
+3c. [QuantityManager](https://github.com/DataCQProject/InstrumentServer/wiki/QuantityManager)
 
 
 
