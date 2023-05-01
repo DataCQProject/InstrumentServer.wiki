@@ -2,13 +2,10 @@
 * [About](https://github.com/DataCQProject/InstrumentServer/wiki/)
 * [License](https://github.com/DataCQProject/InstrumentServer/wiki/License)
 * Architecture
-### [User Guide](https://github.com/DataCQProject/InstrumentServer/wiki/User-Guide)
-1. Setup
-2. Instrument Server
-3. Drivers and Managers \
-&nbsp; 
-3a. Drivers \
-&nbsp; 
-3b. [InstrumentManager](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager) \
-&nbsp; 
-3c. [QuantityManager](https://github.com/DataCQProject/InstrumentServer/wiki/QuantityManager)
+* [User Guide](https://github.com/DataCQProject/InstrumentServer/wiki/User-Guide) \
+&nbsp; 1. Setup \
+&nbsp; 2. Instrument Server \
+&nbsp; 3. Drivers and Managers \
+&nbsp; &nbsp; &nbsp; &nbsp; 3a. Drivers \
+&nbsp; &nbsp; &nbsp; &nbsp; 3b. [InstrumentManager](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager) \
+&nbsp; &nbsp; &nbsp; &nbsp; 3c. [QuantityManager](https://github.com/DataCQProject/InstrumentServer/wiki/QuantityManager)
