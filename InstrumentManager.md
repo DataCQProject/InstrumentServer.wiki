@@ -38,11 +38,11 @@ Returns instrument delay in seconds.
 Returns instrument timeout in seconds.
 
 ## Property Setters
-`timeout setter` \
+`timeout setter(value: float)` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sets instrument timeout to value in seconds.
 
-`delay setter` \
+`delay setter(value: float)` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sets instrument delay to value in seconds.
 
@@ -68,6 +68,11 @@ Queries and returns current value of Quantity manager with name `quantity`.
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sets the value of the Quantity manager with name `quantity` to `value`.
 
+## Private Methods
+
+`_initialize_instrument(msg: str) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sends a string message to the instrument.
 
 # Subclassing
 
