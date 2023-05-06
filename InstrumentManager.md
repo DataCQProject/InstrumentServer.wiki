@@ -68,6 +68,42 @@ Queries and returns current value of Quantity manager with name `quantity`.
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sets the value of the Quantity manager with name `quantity` to `value`.
 
+`read_values() -> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`ask_for_values(msg: str, format: obj) -> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`clear() -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`trigger() -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`read_raw() -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`get_visible_quantities() -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`get_latest_value(quantity: str) -> latest_value: obj` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`set_default_value(quantity: str) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`update_visibility(quantity_changed: obj, new_value: obj) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
 ## Private Methods
 
 `_initialize_instrument(connection: str) -> None` \
