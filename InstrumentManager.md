@@ -37,6 +37,15 @@ Returns instrument delay in seconds.
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Returns instrument timeout in seconds.
 
+## Property Setters
+`timeout setter` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sets instrument timeout to value in seconds.
+
+`delay setter` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sets instrument delay to value in seconds.
+
 ## Public Methods
 
 `write(msg: str) -> None` \
