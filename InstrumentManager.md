@@ -72,7 +72,31 @@ Sets the value of the Quantity manager with name `quantity` to `value`.
 
 `_initialize_instrument(connection: str) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Sends a string message to the instrument.
+Place Holder.
+
+`_check_model(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`_initialize_visa_settings(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`_intialize_serial_settings(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`_initialize_quantities(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`_startup(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
+
+`_is_serial_instrument(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Place Holder.
 
 # Subclassing
 
