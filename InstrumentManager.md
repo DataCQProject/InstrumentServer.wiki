@@ -17,6 +17,26 @@ The InstrumentManager class contains the basic functionality to communicate with
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Returns a dictionary with quantity name as the key and corresponding QuantityManager as the value.
 
+`Name-> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Returns instrument name.
+
+`Model_name -> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Returns instrument_interface manufacturer.
+
+`Address -> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Returns instrument_interface address.
+
+`Delay -> float` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Returns instrument delay in seconds.
+
+`Timeout -> float` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Returns instrument timeout in seconds.
+
 ## Public Methods
 
 `write(msg: str) -> None` \
