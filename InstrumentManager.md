@@ -70,7 +70,7 @@ Sets the value of the Quantity manager with name `quantity` to `value`.
 
 ## Private Methods
 
-`_initialize_instrument(msg: str) -> None` \
+`_initialize_instrument(connection: str) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sends a string message to the instrument.
 
