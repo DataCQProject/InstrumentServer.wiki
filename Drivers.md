@@ -1,1 +1,0 @@
-Instrument drivers are stored in the form of an .ini file.
