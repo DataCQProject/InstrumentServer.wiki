@@ -12,5 +12,15 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 * Instrument Server uses `PostgreSQL` DB for persistence. In order to easily facilitate easy deployment of DB with minimal effort, Instrument Server will connect to a containerized instance of `PostgreSQL` running inside of a Docker container. To enable running on Docker containers, `Docker Desktop` is needed. 
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
+
+### 3. Clone Instrument Server Repository
+* In order to use `git` features, `git` needs to be installed on the host system. 
+* [Git for Windows](https://gitforwindows.org/)
+* Clone the Repository: 
+  * 1. Navigate to where you would like to close Instrument Server.
+  * 2. In `Windows Explorer`, right-click and click `GIt Bash Here`. This will pop-up a terminal style CLI.
+  * 3. Run `git clone https://github.com/DataCQProject/InstrumentServer.git` (HTTPS). We prefer you setup a SSH Private/Public keypair to use with GitHub
+  * 4. A new directory will be created called `InstrumentServer`.
+
 ### 3. Setting up a Python Virtual Environment 
 * Instrument Server uses various Python packages, these packages need to be installed prior to running Instrument Server. This project uses the Python `pip` package-management system to facilitate this. 
