@@ -1,7 +1,7 @@
 # Table of Contents
 * [Home](https://github.com/DataCQProject/InstrumentServer/wiki/)
 * [License](https://github.com/DataCQProject/InstrumentServer/wiki/License)
-* Architecture
+* [Architecture](https://github.com/DataCQProject/InstrumentServer/wiki/Architecture)
 * User Guide \
 &nbsp; 1. Setup \
 &nbsp; 2. Instrument Server \
