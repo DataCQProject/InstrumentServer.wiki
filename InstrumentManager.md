@@ -1,7 +1,7 @@
 _This page contains the documentation on the InstrumentManager and how to subclass it for custom drivers._
 
 
-The InstrumentManager class contains the basic functionality to communicate with instruments in an object oriented manner. The class communicates with instruments using the VISA interface (For non-VISA interfaced instruments see [Subclassing](https://github.com/DataCQProject/InstrumentServer/wiki/_new#subclassing)). 
+The InstrumentManager class contains the basic functionality to communicate with instruments in an object oriented manner. The class communicates with instruments using the VISA interface (For non-VISA interfaced instruments see [Subclassing](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager#subclassing)). 
 
 # Relavent Methods and Properties
 ## Constructor
