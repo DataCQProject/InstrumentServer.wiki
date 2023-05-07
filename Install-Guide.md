@@ -27,4 +27,20 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
   * 4. A new directory will be created called `InstrumentServer`.
 
 ### 3. Setting up a Python Virtual Environment 
-* Instrument Server uses various Python packages, these packages need to be installed prior to running Instrument Server. This project uses the Python `pip` package-management system to facilitate this. 
+* Instrument Server uses various Python packages, these packages need to be installed prior to running Instrument Server. This project uses the Python `pip` package-management system to facilitate this. These packages will be installed into an isolated Python environment (separate from host python) facilitated by `virtualenv`. 
+* A Windows "Batch" script was written to automate this: `setupEnv.bat` which is meant to run from a Windows CMD Terminal:
+1. Open Terminal / Command Prompt 
+2. Navigate to the cloned `InstrumentServer` directory... (You can also right-click in File Explorer and click "Open Terminal" (might not be present). 
+3. Run the batch script (press return twice):
+
+Example:
+```
+C:\GitHub\Test\InstrumentServer>setupEnv.bat
+"This script will install virtualenv & setup a Python Virtual Environment -> venv"
+Press any key to continue . . .
+"Installing Python virtualenv"
+"Checking for pip updates..."
+...
+(venv) C:\GitHub\Test\InstrumentServer>
+```
+4. Notice the `venv` in front of the command prompt. That indicates that you are inside of the `venv` python virtual environment. 
