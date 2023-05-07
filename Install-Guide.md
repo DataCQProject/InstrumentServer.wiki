@@ -3,7 +3,7 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 ### 1. Installing Python `3.11.0`+
 * Instrument Server was developed on Python `3.11.0`, so any version of 3.11+ should work. 
 * [Python 3.11.0 Windows installer (64-bit)](https://www.python.org/ftp/python/3.11.0/python-3.11.0-amd64.exe)
-* Make sure to add python to your PATH
+* Make sure to add python.exe to your PATH
 
 ![image](https://user-images.githubusercontent.com/15895137/236698534-c9aa57e1-af3e-414a-b12b-8948b4327002.png)
 
