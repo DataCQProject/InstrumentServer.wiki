@@ -28,7 +28,7 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 
 ### 3. Setting up a Python Virtual Environment 
 * Instrument Server uses various Python packages, these packages need to be installed prior to running Instrument Server. This project uses the Python `pip` package-management system to facilitate this. These packages will be installed into an isolated Python environment (separate from host python) facilitated by `virtualenv`. 
-* A Windows "Batch" script was written to automate this: `setupEnv.bat` which is meant to run from a Windows CMD Terminal:
+* A Windows "Batch" script was written to automate this: [setupEnv.bat](https://github.com/DataCQProject/InstrumentServer/blob/main/setupEnv.bat) which is meant to run from a Windows CMD Terminal:
 1. Open Terminal / Command Prompt 
 2. Navigate to the cloned `InstrumentServer` directory... (You can also right-click in File Explorer and click "Open Terminal" (might not be present). 
 3. Run the batch script (press return twice):
@@ -43,4 +43,13 @@ Press any key to continue . . .
 ...
 (venv) C:\GitHub\Test\InstrumentServer>
 ```
-4. Notice the `venv` in front of the command prompt. That indicates that you are inside of the `venv` python virtual environment. 
+4. Notice the `venv` in front of the command prompt. That indicates that you are inside of the `venv` python virtual environment that was just created. Leave the terminal open while proceeding to the next step. 
+
+### 4. Installing all required Python Packages (via `pip`)
+* We will use `pip` to install all the packages we need. All the required packages and specific versions are specified in [requirements.txt](https://github.com/DataCQProject/InstrumentServer/blob/main/requirements.txt). 
+* Another Windows "Batch" script was written to automate this: [installPackages.bat](https://github.com/DataCQProject/InstrumentServer/blob/main/installPackages.bat)
+* (Inside of `venv` virtual environment, run `installPackages.bat`:
+```
+(venv) C:\GitHub\Test\InstrumentServer>installPackages.bat
+```
+* This might take a while... make some ☕ and or take a break 🙂 
