@@ -2,7 +2,7 @@
 * [Home](https://github.com/DataCQProject/InstrumentServer/wiki/)
 * [License](https://github.com/DataCQProject/InstrumentServer/wiki/License)
 * Architecture
-* [User Guide](https://github.com/DataCQProject/InstrumentServer/wiki/User-Guide) \
+* User Guide \
 &nbsp; 1. Setup \
 &nbsp; 2. Instrument Server \
 &nbsp; 3. Drivers and Managers \
