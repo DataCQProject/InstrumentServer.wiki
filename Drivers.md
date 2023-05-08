@@ -8,7 +8,7 @@ A driver file should be in the form of an INI configuration file and must contai
 
 `version`: version of the driver. Should be updated any time changes are made. This is an optional field and is only used to help the user keep track of any updates.
 
-`driver_path`: the path to a user-defined [`InstrumentManager`](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager#subclassing). The path can be an absolute path or relative to the directory that the INI driver is in.
+`driver_path`: the path to a user-defined [`InstrumentManager`](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager#subclassing). The path can be an absolute path or relative to the directory that the INI driver is in. **NOTE: the module name must be the same as the class name.**
 
 `interface`†: communication interface of the instrument connection.
 
