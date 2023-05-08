@@ -78,41 +78,41 @@ Sends a string message to the instrument and reads a list of floating point valu
 
 `clear() -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Clears the instrument.
 
 `trigger() -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Sends a trigger signal to the instrument to initiate a measurement or an acquisition.
 
 `read_raw() -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Reads raw binary data from the instrument.
 
 `get_visible_quantities() -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Returns a list of all visible quantities.
 
 `get_latest_value(quantity: str) -> latest_value: obj` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Sets the latest value for given quantity.
 
 `set_default_value(quantity: str) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Sets default value for given quantity.
 
 `update_visibility(quantity_changed: obj, new_value: obj) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Updates visibility of all quantities to given value whose state_quant is the quantity_changed.
 
 ## Private Methods
 
 `_initialize_instrument(connection: str) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Initializes PyVISA resource if a PyVISA resource string was given at construction.
 
 `_check_model(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Queries instrument for model ID and compares to models listed in driver.
 
 `_initialize_visa_settings(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
