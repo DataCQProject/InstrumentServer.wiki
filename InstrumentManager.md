@@ -116,7 +116,7 @@ Queries instrument for model ID and compares to models listed in driver.
 
 `_initialize_visa_settings(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Initializes instrument timeout, termination character, end of message, and query error using data in self._driver['VISA'].
 
 `_intialize_serial_settings(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
