@@ -56,9 +56,13 @@ Sends a string message to the instrument.
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Returns instrument output.
 
-`ask(msg: str) -> str` \
+`ask(msg: str) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sends a string message to the instrument and returns instrument output.
+
+`close() -> str` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sends final command to instrument if defined in driver and closes instrument and related resources.
 
 `get_value(quantity: str) -> obj` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
@@ -138,7 +142,7 @@ Initializes Instrument string true and false using data in self._driver['VISA'].
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sends relevant start up commands to instrument.
 
-`_is_serial_instrument(None) -> None` \
+`_is_serial_instrument(None) -> bool` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Checks if the instrument uses serial to communicate.
 
