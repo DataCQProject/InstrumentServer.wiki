@@ -88,4 +88,5 @@ cb4242c9e441   adminer                "entrypoint.sh php -…"   5 weeks ago   U
 * In File Explorer, navigate to the area where `InstrumentServer` repository was cloned.
 * Double-click on [startServer.bat](https://github.com/DataCQProject/InstrumentServer/blob/main/startServer.bat). This will deploy instrument server in a couple of seconds. 
 
-![Screenshot 2023-05-08 151758](https://user-images.githubusercontent.com/15895137/236937742-938c946a-54d4-4ec4-aa01-19cb856c9b5c.jpg)
+![Screenshot 2023-05-08 152311](https://user-images.githubusercontent.com/15895137/236938318-79bf4133-3ee8-4423-a2b4-d9f39decc861.jpg)
+
