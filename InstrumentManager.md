@@ -152,7 +152,10 @@ Checks if the instrument uses serial to communicate.
 
 # Subclassing
 
-The class, as-is, can communicate with (most) instruments that support the VISA interface. The InstrumentManager uses PyVisa to communicate with VISA instruments. It uses PyVisa's [`ResourceManager`](https://pyvisa.readthedocs.io/en/latest/api/resourcemanager.html) to instantiate a PyVisa [`Instrument`](https://pyvisa.readthedocs.io/en/1.5-docs/instruments.html) to communicate with an instrument. For most instances, users will subclass the `InstrumentManager` because the the instrument does not support the VISA protocol. The most basic subclassing for non-VISA instruments will override `_initialize_instrument(connection)`. `read()`, and `write(msg)` will need to be overwritten if the instrument object does not use the same formatting as PyVisa's `Instrument.write(msg)` and `Instrument.read()`.
+The class, as-is, can communicate with (most) instruments that support the VISA interface. The InstrumentManager uses PyVisa to communicate with VISA instruments. It uses PyVisa's [`ResourceManager`](https://pyvisa.readthedocs.io/en/latest/api/resourcemanager.html) to instantiate a PyVisa [`Instrument`](https://pyvisa.readthedocs.io/en/1.5-docs/instruments.html) to communicate with an instrument. For most instances, users will subclass the `InstrumentManager` because the the instrument does not support the VISA protocol. To subclass the `InstrumentManager`, define the path to the custom `InstrumentManager` in the [`driver_path` field under `[General settings]` of the driver](https://github.com/DataCQProject/InstrumentServer/wiki/Drivers#general-settings). **NOTE: the module name must be the same as the class name.**
+
+The most basic subclassing for non-VISA instruments will override `_initialize_instrument(connection)`. `read()`, and `write(msg)` will need to be overwritten if the instrument object does not use the same formatting as PyVisa's `Instrument.write(msg)` and `Instrument.read()`. 
+
 
 ``` Python
 class CustomInstrumentManager(InstrumentManager):
@@ -174,21 +177,4 @@ class CustomInstrumentManager(InstrumentManager):
 
 The `read` and `write` methods are used throughout the `InstrumentManager` and are used in methods such as `ask(msg)` and will be automatically sent to the `QuantityManager` without need to overwrite `_initialize_quantities()`. If functionality for setting/getting any quantity values needs to be changed, please see [Subclassing for QuantityManagers](https://github.com/DataCQProject/InstrumentServer/wiki/QuantityManager#subclassing). While it is possible to change the functionality with just the `InstrumentMager`, doing so would require complex functionality in the `read` and `write` methods; therefore, it is easier and better to create a custom `QuantityManager`.
 
-To specify the driver path of a custom module (e.g. Picoscope 6000), users can utilize the `driver_path` parameter in a .ini file. This file allows the user to define the location of the driver that is associated with the custom module. By specifying this path in the .ini file, the user can ensure that the custom module can be accessed and utilized properly within the environment.
-
-``` ini
-[General settings]
-
-# The name is shown in all the configuration windows
-name: Picoscope 6000 Series
-
-
-# The version string should be updated whenever changes are made to this config file
-version: 1.0
-
-# Name of folder containing the code defining a custom driver. Do not define this item
-# or leave it blank for any standard driver based on the built-in VISA interface.
-driver_path: Picoscope_6000/Picoscope_6000.py
-
-
-```
+To specify the driver path of a custom module (e.g. Picoscope 6000), users can utilize the `driver_path` parameter in a .ini file. This file allows the user to define the location of the driver that is associated with the custom module. By specifying this path in the .ini file, the user can ensure that the custom module can be accessed and utilized properly within the environment. 
