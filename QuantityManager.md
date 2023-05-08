@@ -71,7 +71,7 @@ Sets the value of the quantity to its default value as defined in the driver by 
 
 In order to use a custom QuantityManager, you must also create a custom [InstrumentManager](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager#subclassing) and override its `_initialize_quantities()` method.
 
-The following code shows the bare basics of how to use a user-defined `MyQuantityManager` for a quantity named `My Quantity`:
+The following code shows the bare basics of how to use a user-defined `MyQuantityManager` for a quantity named `My Quantity`. The example code only updates `latest_value` rather than writing to the instrument.
 
 ``` Python
 # basic requirements for subclassing the InstrumentManager to use custom QuantityManagers
@@ -88,9 +88,9 @@ class MyInstrumentManager(InstrumentManager):
 
 
 class MyQuantityManager(QuantityManager):
-    # TODO
-    pass
+    def set_value(self, value):
+        self.set_latest_value(value)
 
-
-
+    def get_value(self):
+        return self.get_latest_value()
 ```
