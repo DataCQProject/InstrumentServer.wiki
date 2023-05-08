@@ -170,7 +170,7 @@ class CustomInstrumentManager(InstrumentManager):
 
 The `read` and `write` methods are used throughout the `InstrumentManager` and are used in methods such as `ask(msg)` and will be automatically sent to the `QuantityManager` without need to overwrite `_initialize_quantities()`. If functionality for setting/getting any quantity values needs to be changed, please see [Subclassing for QuantityManagers](https://github.com/DataCQProject/InstrumentServer/wiki/QuantityManager#subclassing). While it is possible to change the functionality with just the `InstrumentMager`, doing so would require complex functionality in the `read` and `write` methods; therefore, it is easier and better to create a custom `QuantityManager`.
 
-To specify the driver path of a custom module, the user can utilize driver_path in a .ini file. This file allows the user to define the location of the driver that is associated with the custom module. By specifying this path in the .ini file, the user can ensure that the custom module can be accessed and utilized properly within the environment.
+To specify the driver path of a custom module (e.g. Picoscope 6000), the user can utilize driver_path in a .ini file. This file allows the user to define the location of the driver that is associated with the custom module. By specifying this path in the .ini file, the user can ensure that the custom module can be accessed and utilized properly within the environment.
 
 ``` ini
 [General settings]
