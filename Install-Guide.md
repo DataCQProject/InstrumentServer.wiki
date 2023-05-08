@@ -84,3 +84,8 @@ cb4242c9e441   adminer                "entrypoint.sh php -…"   5 weeks ago   U
 ![image](https://user-images.githubusercontent.com/15895137/236745320-41f8458d-94c4-41ef-bb4f-6f9d56448e4b.png)
 
 ### 9. Running Instrument Server
+* A script was written to easily deploy Instrument Server (note: The DB needs to be deployed/enabled prior to running). 
+* In File Explorer, navigate to the area where `InstrumentServer` repository was cloned.
+* Double-click on [startServer.bat](https://github.com/DataCQProject/InstrumentServer/blob/main/startServer.bat). This will deploy instrument server in a couple of seconds. 
+
+![Screenshot 2023-05-08 151758](https://user-images.githubusercontent.com/15895137/236937742-938c946a-54d4-4ec4-aa01-19cb856c9b5c.jpg)
