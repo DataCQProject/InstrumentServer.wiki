@@ -19,7 +19,7 @@ _Displays the '[Create Experiment](https://github.com/DataCQProject/InstrumentSe
 
 * `_working_instruments`: dictionary of instruments added for the experiment in the Channels table
 
-        Dictionary format: key -> Instrument Name, value -> InstrumentManager object
+    `Dictionary format: key -> Instrument Name, value -> InstrumentManager object`
 * `experiment_DTO`: the Data Transfer Object with experiment details that the Experiment Runner uses
 
 **Relevant Methods:**
@@ -73,11 +73,11 @@ _Constructs the Channels Table Tree Widget and implements all its functionality_
 **Relevant attributes:**
 
 * `channels_added`: dictionary for added channels in the table
-    Dictionary format: key -> Instrument Name, value -> InstrumentManager object
+    `Dictionary format: key -> Instrument Name, value -> InstrumentManager object`
 * `quantities_added`: dictionary for quantities of each added channel
-    Dictionary format: key -> instrument name
+    `Dictionary format: key -> instrument name
                        value -> dictionary of quantity and QuantityManager objects
-               example: self.quantities_added[ins_name][qty_name] = QuanttityManager object
+               example: self.quantities_added[ins_name][qty_name] = QuantityManager object`
 
 **Relevant methods:**
 
@@ -90,16 +90,37 @@ _Constructs the Channels Table Tree Widget and implements all its functionality_
 
 ---
 
-StepSequenceTreeWidget
+`class GUI.experimentWindowGui.StepSequenceTreeWidget(channels_added, item_valid, logger)`
+
+**Bases**: [PyQt6.QtWidgets.QTreeWidget]
+
+_Constructs the Step Sequence Table Tree Widget and implements all its functionality_
 
 
-        # dictionary for available channels
-        # key -> Instrument Name, value -> InstrumentManager object
-        self.channels_added = channels_added
+**Parameters for __init__ constructor:**
 
-        # dictionary for quantities of each added channel
-        # key: (instrument_name, quantity_name)
-        # value: SequenceConstructor object
-        self.quantities_added = dict()
+* `channels_added` - dictionary for added channels in the table
+* `item_valid` - Callable to the item_valid method in the parent gui (ExperimentWindowGUI)
+* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+
+**Relevant attributes:**
+
+* `channels_added`: dictionary for added channels in the table
+    `Dictionary format: key -> Instrument Name, value -> InstrumentManager object`
+* `quantities_added`: dictionary for quantities of each added channel
+    `Dictionary format: key -> tuple (instrument_name, quantity_name)
+                       value -> SequenceConstructor object`
+
+**Relevant methods:**
+
+* `check_item_valid(instrument_name: str, quantity_name: str)`: Returns False if the quantity already exists in this table so that it cannot be added again or elsewhere
+* `add_tree_item(sequence_constructor: SequenceConstructor)`: Adds a QTreeWidgetItem for a quantity with its step sequence data
+* `show_sequence_constructor_gui(selected_item: QTreeWidgetItem)`: Displays a quantity's SequenceConstructor dialog and updates the QTreeWidgetItem with the modified step sequence data
+* `remove_quantity()`: Removes a selected quantity sequence from the Step Sequence Table
+* `remove_channel(cute_name: str)`: Removes all quantity sequences related to an instrument from the Step Sequence Table
+* `update_tree()`: Sort the tree items based on level value
+* `step_sequence_table_selection_changed()`: Handle selection change in Step Sequence table. Implement if needed.
+* `validate_sequence()`: Check if the step sequences in the table are valid for an experiment. Check if quantities at the same level have the same number of points.
+* `get_step_sequence_quantities()`: Provides input quantities and quantity sequences details for the Experiment DTO
 
 
