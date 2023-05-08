@@ -98,3 +98,22 @@ class MyQuantityManager(QuantityManager):
     def get_value(self):
         return self.get_latest_value()
 ```
+
+In a similar fashion to subclassing InstrumentManager, users can specify the driver path of a custom module by utilizing the driver_path parameter in a .ini file. This allows the user to define the location of the driver associated with the custom module (e.g. Picoscope 6000). It is highly recommended to store the custom QuantityManager and custom InstrumentManager modules in the same Python file for optimal organization and ease of access.
+
+``` ini
+[General settings]
+
+# The name is shown in all the configuration windows
+name: Picoscope 6000 Series
+
+
+# The version string should be updated whenever changes are made to this config file
+version: 1.0
+
+# Name of folder containing the code defining a custom driver. Do not define this item
+# or leave it blank for any standard driver based on the built-in VISA interface.
+driver_path: Picoscope_6000/Picoscope_6000.py
+
+
+```
