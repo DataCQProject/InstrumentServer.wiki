@@ -3,7 +3,7 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 ### 1. Installing Python `3.11.0`+
 * Instrument Server was developed on Python `3.11.0`, so any version of 3.11+ should work. 
 * [Python 3.11.0 Windows installer (64-bit)](https://www.python.org/ftp/python/3.11.0/python-3.11.0-amd64.exe)
-* Make sure to add python.exe to your PATH
+* Make sure to add `python.exe` to your PATH
 
 ![image](https://user-images.githubusercontent.com/15895137/236698534-c9aa57e1-af3e-414a-b12b-8948b4327002.png)
 
@@ -21,8 +21,8 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 * In order to use `git` features, `git` needs to be installed on the host system. 
 * [Git for Windows](https://gitforwindows.org/)
 * Clone the Repository: 
-  * 1. Navigate to where you would like to close Instrument Server.
-  * 2. In `Windows Explorer`, right-click and click `GIt Bash Here`. This will pop-up a terminal style CLI.
+  * 1. Navigate to where you would like to clone Instrument Server.
+  * 2. In `Windows Explorer`, right-click and click `GIt Bash Here`. This will pop-up a terminal style CLI. If the option is not available, navigate to the desired directory via Command Prompt.
   * 3. Run `git clone https://github.com/DataCQProject/InstrumentServer.git` (HTTPS). We prefer you setup a SSH Private/Public keypair to use with GitHub
   * 4. A new directory will be created called `InstrumentServer`.
 
