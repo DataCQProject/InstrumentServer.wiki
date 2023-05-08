@@ -105,6 +105,5 @@ All instrument quantities must have their own section. For example, if the instr
 `get_cmd`: command to get quantity's values. Defaults to `set_cmd?`
 
 \
-\
 \* _Indicates a required field._ \
 † _Indicates field will be overridden by the GUI when adding instrument to the server._
