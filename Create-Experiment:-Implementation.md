@@ -1,4 +1,6 @@
+_This page contains implementation details of the 'Create Experiment' window_
 
+##
 
 `class GUI.experimentWindowGui.ExperimentWindowGui(parent_gui, ics, logger)`
 
@@ -55,6 +57,49 @@ _Displays the '[Create Experiment](https://github.com/DataCQProject/InstrumentSe
 
 ---
 
+`class GUI.experimentWindowGui.ChannelsTreeWidget(parent_gui, channels_added, logger)`
 
+**Bases**: [PyQt6.QtWidgets.QTreeWidget]
+
+_Constructs the Channels Table Tree Widget and implements all its functionality_
+
+
+**Parameters for __init__ constructor:**
+
+* `parent_gui` - Reference to the parent gui, ExperimentWindowGui
+* `channels_added` - dictionary for added channels in the table
+* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+
+**Relevant attributes:**
+
+* `channels_added`: dictionary for added channels in the table
+    Dictionary format: key -> Instrument Name, value -> InstrumentManager object
+* `quantities_added`: dictionary for quantities of each added channel
+    Dictionary format: key -> instrument name
+                       value -> dictionary of quantity and QuantityManager objects
+               example: self.quantities_added[ins_name][qty_name] = QuanttityManager object
+
+**Relevant methods:**
+
+* `add_channel_item(instrument_manager)`: Adds a connected instrument and all its quantities to the Channels table
+* `get_value(quantity)`: Gets the value for the quantity, similar implementation as quantity frames in the instrument manager GUI
+* `remove_channel()`: Removes a instrument and all its quantities from the Channels table
+* `show_quantity_frame_gui(selected_item: QTreeWidgetItem)`: Resuses quantity frames to modify the value of a quantity
+* `_handle_quant_value_change(quantity_changed, new_value)`: Called by QuantityFrame when the quantity's value is changed. Sets visibility of other quantities depending on new value.
+* `channels_table_selection_changed()`: Handle selection change in Channels table. Implement if needed.
+
+---
+
+StepSequenceTreeWidget
+
+
+        # dictionary for available channels
+        # key -> Instrument Name, value -> InstrumentManager object
+        self.channels_added = channels_added
+
+        # dictionary for quantities of each added channel
+        # key: (instrument_name, quantity_name)
+        # value: SequenceConstructor object
+        self.quantities_added = dict()
 
 
