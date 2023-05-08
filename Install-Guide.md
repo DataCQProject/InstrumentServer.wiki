@@ -11,13 +11,19 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 ### 2. Install NI VISA Backend
 * Since Instrument Server uses `pyVISA` to connect to VISA Instruments, a suitable host VISA backend is necessary. Since `pyVISA` was tested to worked with National Instrument's (NI) `NI-VISA`, it to recommended to install this one.
 * [NI-VISA](https://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html#460225)
+
+
+### 3. Install PicoScope Backend (optional)
+* Instrument server uses `picoscope` Python package to connect to Picscope Instruments. Just like for VISA, it also needs a backend. 
+* Download & Install the appropriate [PicoScope Downloads](https://www.picotech.com/downloads) backend & application from Pico Technology.
+
  
-### 3. Install Docker Desktop
+### 4. Install Docker Desktop
 * Instrument Server uses `PostgreSQL` DB for persistence. In order to easily facilitate easy deployment of DB with minimal effort, Instrument Server will connect to a containerized instance of `PostgreSQL` running inside of a Docker container. To enable running on Docker containers, `Docker Desktop` is needed. 
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 
-### 3. Clone Instrument Server Repository
+### 5. Clone Instrument Server Repository
 * In order to use `git` features, `git` needs to be installed on the host system. 
 * [Git for Windows](https://gitforwindows.org/)
 * Clone the Repository: 
@@ -26,7 +32,7 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
   * 3. Run `git clone https://github.com/DataCQProject/InstrumentServer.git` (HTTPS). We prefer you setup a SSH Private/Public keypair to use with GitHub
   * 4. A new directory will be created called `InstrumentServer`.
 
-### 3. Setting up a Python Virtual Environment 
+### 6. Setting up a Python Virtual Environment 
 * Instrument Server uses various Python packages, these packages need to be installed prior to running Instrument Server. This project uses the Python `pip` package-management system to facilitate this. These packages will be installed into an isolated Python environment (separate from host python) facilitated by `virtualenv`. 
 * A Windows "Batch" script was written to automate this: [setupEnv.bat](https://github.com/DataCQProject/InstrumentServer/blob/main/setupEnv.bat) which is meant to run from a Windows CMD Terminal:
 1. Open Terminal / Command Prompt 
@@ -54,7 +60,7 @@ Press any key to continue . . .
 ```
 * This might take a while... make some ☕ and or take a break 🙂 
 
-### 5. Deploy `PostgreSQL` Database
+### 7. Deploy `PostgreSQL` Database
 * Now with docker desktop installed, we are ready to deploy the `PostgreSQL` database.
 * In Windows Command Prompt (Terminal), navigate to where `InstrumentServer` was clone and go into the `\DB` directory. 
 * There is a [docker-compose.yaml](https://github.com/DataCQProject/InstrumentServer/blob/main/DB/docker-compose.yaml) file that defines the containerized `PostgreSQL` as well as a local web application called `adminer` which can be used to manage the DB (optional, but enabled by default).
