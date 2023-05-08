@@ -63,3 +63,10 @@ Press any key to continue . . .
 ```
 C:\GitHub\InstrumentServer\DB>docker-compose up -d
 ```
+* You can see all running containers with `docker ps` (optional):
+```
+C:\GitHub\InstrumentServer\DB>docker ps
+CONTAINER ID   IMAGE                  COMMAND                  CREATED       STATUS          PORTS                    NAMES
+14b42997fd70   postgres:15.2-alpine   "docker-entrypoint.s…"   5 weeks ago   Up 33 minutes   0.0.0.0:5432->5432/tcp   instrument_server_db
+cb4242c9e441   adminer                "entrypoint.sh php -…"   5 weeks ago   Up 33 minutes   0.0.0.0:8080->8080/tcp   adminer_client
+```
