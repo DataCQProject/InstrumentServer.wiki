@@ -28,7 +28,10 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 * [Git for Windows](https://gitforwindows.org/)
 * Clone the Repository: 
   * 1. Navigate to where you would like to clone Instrument Server.
-  * 2. In `Windows Explorer`, right-click and click `GIt Bash Here`. This will pop-up a terminal style CLI. If the option is not available, navigate to the desired directory via Command Prompt.
+  * 2. In `Windows Explorer`, right-click and click `GIt Bash Here`. This will pop-up a terminal style CLI. If the option is not available, navigate to the desired directory via `Git Bash` app for Windows.
+
+![image](https://user-images.githubusercontent.com/15895137/236744954-dff967ed-a85f-471c-bb8c-c37eb3024c08.png)
+
   * 3. Run `git clone https://github.com/DataCQProject/InstrumentServer.git` (HTTPS). We prefer you setup a SSH Private/Public keypair to use with GitHub
   * 4. A new directory will be created called `InstrumentServer`.
 
