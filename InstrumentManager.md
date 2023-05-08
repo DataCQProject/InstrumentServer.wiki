@@ -158,6 +158,7 @@ The most basic subclassing for non-VISA instruments will override `_initialize_i
 
 
 ``` Python
+# The file name is CustomInstrumentManager.py
 class CustomInstrumentManager(InstrumentManager):
     # Constructor will call at run-time
     def _initialize_instrument(self, connection):
