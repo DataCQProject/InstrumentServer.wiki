@@ -6,7 +6,7 @@
 &nbsp; 1. [Install Guide](https://github.com/DataCQProject/InstrumentServer/wiki/Install-Guide) \
 &nbsp; 2. Instrument Server \
 &nbsp; 3. Manual Instrument Control \
-&nbsp; 4. Expermiment Module \
+&nbsp; 4. [Experiment Module](https://github.com/DataCQProject/InstrumentServer/wiki/Experiment-Module) \
 &nbsp; 5. Drivers and Managers \
 &nbsp; &nbsp; &nbsp; &nbsp; 5a. [Drivers](https://github.com/DataCQProject/InstrumentServer/wiki/Drivers) \
 &nbsp; &nbsp; &nbsp; &nbsp; 5b. [InstrumentManager](https://github.com/DataCQProject/InstrumentServer/wiki/InstrumentManager) \
