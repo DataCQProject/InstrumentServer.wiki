@@ -107,3 +107,81 @@ All instrument quantities must have their own section. For example, if the instr
 \
 \* _Indicates a required field._ \
 † _Indicates field will be overridden by the GUI when adding instrument to the server._
+
+
+# Example Driver
+
+``` .ini
+[General settings]
+name: Agilent 33220A Waveform Generator
+version: 1.0
+driver_path: Agilent_33220A_WaveformGenerator/Manager
+interface: TCPIP
+
+[Model and options]
+model_str_1: 33220A
+check_model: True
+model_id_1: Agilent Technologies,33220A
+
+[VISA settings]
+use_visa: True
+reset: True
+timeout: 2
+error_cmd: :SYST:ERR?
+init: *ESE 60;:SOUR:VOLT:UNIT VPP;:FORM:BORD SWAP;
+
+[Function]
+datatype: COMBO
+def_value: Sinusoid
+combo_def_1: Sinusoid
+combo_def_2: Square
+combo_def_3: Ramp
+combo_def_4: Pulse
+combo_def_5: Noise
+combo_def_6: DC
+combo_def_7: User
+cmd_def_1: SIN
+cmd_def_2: SQU
+cmd_def_3: RAMP
+cmd_def_4: PULS
+cmd_def_5: NOIS
+cmd_def_6: DC
+cmd_def_7: USER
+set_cmd: :FUNC
+
+[Output load]
+datatype: COMBO
+def_value: 50 Ohm
+combo_def_1: 50 Ohm
+combo_def_2: 10 kOhm
+cmd_def_1: +5.0000000000000E+01
+cmd_def_2: +1.0000000000000E+04
+set_cmd: :OUTP:LOAD
+group: Output
+
+[Frequency]
+datatype: DOUBLE
+def_value: 1E3
+unit: Hz
+set_cmd: :FREQ
+state_quant: Function
+state_value_1: Sinusoid
+state_value_2: Ramp
+state_value_3: Pulse
+state_value_4: Square
+state_value_5: Noise
+state_value_6: User
+
+[Voltage]
+datatype: DOUBLE
+def_value: 0.1
+unit: V
+set_cmd: :VOLT
+state_quant: Function
+state_value_1: Sinusoid
+state_value_2: Ramp
+state_value_3: Pulse
+state_value_4: Square
+state_value_5: Noise
+state_value_6: User
+```
