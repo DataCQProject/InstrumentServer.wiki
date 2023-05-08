@@ -98,7 +98,7 @@ Returns a list of all visible quantities.
 
 `get_latest_value(quantity: str) -> latest_value: obj` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Sets the latest value for given quantity.
+Returns the latest value for given quantity.
 
 `set_default_value(quantity: str) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
