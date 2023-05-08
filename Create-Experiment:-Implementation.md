@@ -12,7 +12,7 @@ _Displays the '[Create Experiment](https://github.com/DataCQProject/InstrumentSe
 
 * `parent_gui` - Reference to the parent gui, InstrumentServerWindow
 * `ics` - InstrumentConnectionService object
-* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+* `logger` - [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects)
 
 
 **Relevant attributes:**
@@ -68,7 +68,7 @@ _Constructs the Channels Table Tree Widget and implements all its functionality_
 
 * `parent_gui` - Reference to the parent gui, ExperimentWindowGui
 * `channels_added` - dictionary for added channels in the table
-* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+* `logger` - [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects)
 
 **Relevant attributes:**
 
@@ -100,7 +100,7 @@ _Constructs the Step Sequence Table Tree Widget and implements all its functiona
 
 * `channels_added` - dictionary for added channels in the table
 * `item_valid` - Callable to the item_valid method in the parent gui (ExperimentWindowGUI)
-* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+* `logger` - [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects)
 
 **Relevant attributes:**
 
@@ -132,7 +132,7 @@ _Base class for constructing dialog box for a quantity to define the sequence to
 **Parameters for __init__ constructor:**
 
 * `quantity` - QuantityManager object for the quantity being added to the Step Sequence table
-* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+* `logger` - [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects)
 
 **Relevant attributes/properties:**
 
@@ -175,7 +175,7 @@ _Constructs the Log Channels Table Tree Widget and implements all its functional
 
 * `channels_added` - dictionary for added channels in the table
 * `item_valid` - Callable to the item_valid method in the parent gui (ExperimentWindowGUI)
-* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+* `logger` - [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects)
 
 **Relevant attributes:**
 
