@@ -3,6 +3,8 @@ _This page contains the documentation on the QuantityManager and how to subclass
 
 The QuantityManager class contains the basic functionality to update and retrieve quantity values within the instrument. The class communicates with instruments using the VISA interface . 
 
+
+
 # Relavent Methods and Properties
 ## Constructor
 
@@ -14,8 +16,34 @@ The QuantityManager class contains the basic functionality to update and retriev
 * `str_true`: The string value that the instrument understands as `False` as defined in the [driver](https://github.com/DataCQProject/InstrumentServer/wiki/Drivers)
 * `logger`: [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects) 
 
-## Properties
-A lot. I'm not looking forward to this section.
+
+
+## Public Properties
+
+All fields in the [quantity section of the driver](https://github.com/DataCQProject/InstrumentServer/wiki/Drivers#quantities) except for `label`, `combo_def_1,..., combo_def_n`, `cmd_def_1,..., cmd_def_n`, or `state_value_1,..., state_value_n`. These fields are used but are under different names.
+
+`name`: name of the quantity as defined by `label` in the driver.
+
+`combo_cmd`: a dictionary mapping the `combo_str_n` to `cmd_str_n` from the driver.
+
+`state_values`: list of `state_value_1,..., state_value_n` from the driver.
+
+`latest_value`: last known quantity value in the database.
+
+`is_visible`: boolean value determining visibility in experiment module and manual instrument control. This will only ever be false if `state_quant` is not currently a value in `state_values`.
+
+`str_true`: string value that the instrument recognizes as `True` as defined in the VISA Settings in the driver.
+
+`str_false`: string value that the instrument recognizes as `True` as defined in the VISA Settings in the driver.
+
+
+## Private Fields
+
+`_write_method`: the `write` method of the `InstrumentManager` that was passed in at instantiation
+
+`_read_method`: the `read` method of the `InstrumentManager` that was passed in at instantiation
+
+
 
 ## Public Methods
 `set_value(value: obj)` \
