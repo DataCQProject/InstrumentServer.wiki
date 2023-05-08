@@ -1,1 +1,1 @@
-![NIST architecture diagram drawio](https://user-images.githubusercontent.com/43146669/236653710-f1c0369f-768c-4e92-84e9-7096dd7e0847.png)
+![NIST architecture diagram drawio (2)](https://user-images.githubusercontent.com/89507123/236941685-70a05ab3-95a9-408f-bd2c-42c490d18bbd.png)
