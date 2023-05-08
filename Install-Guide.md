@@ -9,7 +9,7 @@ Instrument Server was developed on MS Windows, so Windows is the only supported 
 
 
 ### 2. Install NI VISA Backend
-* Since Instrument Server uses `pyVISA` to connect to Instrument, a suitable host VISA backend is necessary. Since `pyVISA` was tested to worked with National Instrument's (NI) `NI-VISA`, it to recommended to install this one.
+* Since Instrument Server uses `pyVISA` to connect to VISA Instruments, a suitable host VISA backend is necessary. Since `pyVISA` was tested to worked with National Instrument's (NI) `NI-VISA`, it to recommended to install this one.
 * [NI-VISA](https://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html#460225)
  
 ### 3. Install Docker Desktop
