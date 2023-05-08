@@ -86,7 +86,6 @@ _Constructs the Channels Table Tree Widget and implements all its functionality_
 * `remove_channel()`: Removes a instrument and all its quantities from the Channels table
 * `show_quantity_frame_gui(selected_item: QTreeWidgetItem)`: Resuses quantity frames to modify the value of a quantity
 * `_handle_quant_value_change(quantity_changed, new_value)`: Called by QuantityFrame when the quantity's value is changed. Sets visibility of other quantities depending on new value.
-* `channels_table_selection_changed()`: Handle selection change in Channels table. Implement if needed.
 
 ---
 
@@ -119,8 +118,78 @@ _Constructs the Step Sequence Table Tree Widget and implements all its functiona
 * `remove_quantity()`: Removes a selected quantity sequence from the Step Sequence Table
 * `remove_channel(cute_name: str)`: Removes all quantity sequences related to an instrument from the Step Sequence Table
 * `update_tree()`: Sort the tree items based on level value
-* `step_sequence_table_selection_changed()`: Handle selection change in Step Sequence table. Implement if needed.
 * `validate_sequence()`: Check if the step sequences in the table are valid for an experiment. Check if quantities at the same level have the same number of points.
 * `get_step_sequence_quantities()`: Provides input quantities and quantity sequences details for the Experiment DTO
+
+---
+
+`class GUI.experimentWindowGui.SequenceConstructor(quantity, logger)`
+
+**Bases**: [PyQt6.QtWidgets.QDialog]
+
+_Base class for constructing dialog box for a quantity to define the sequence to be added to the Step Sequence Table. Child classes for should implement quantity data type related implementation. Created by sequence_constructor_factory method._
+
+**Parameters for __init__ constructor:**
+
+* `quantity` - QuantityManager object for the quantity being added to the Step Sequence table
+* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+
+**Relevant attributes/properties:**
+
+* `instrument_name`: Name of the instrument the quantity belongs to (str)
+* `quantity_name`: Name of the quantity (str)
+* `data_type`: Data_type as mentioned in the QuantityManager
+* `unit`: Unit if exists (str)
+* `level`: Level in the step sequence table this quantity will be added to
+* `value_flag`: True if single point is selected. False if start and stop values are given.
+* `single_point_value`: Value to be set at when value_flag is True
+* `start_value`: Start value when value_flag is False
+* `stop_value`: Stop value when value_flag is False
+* `number_of_points`: Number of points in [start, stop] (inclusive range) the sequence should be constructed for
+
+```
+Quantities can be set to two different types of values
+        Single point value - quantity is set at a constant value through out the experiment
+        Start stop values - quantity is varied from start to stop values through a list of points determined by one of two attributes
+                        step value -> divide [start, stop] into a list of points with 'step value' difference between each point
+                        number of points -> divide [start, stop] into a list of 'number of points' points
+```
+
+**Relevant methods:**
+
+`* handle_value_checkboxes_toggle()`: Handles toggling between single point and start - stop options. Should be implemented by child class
+* `handle_step_checkboxes_toggle()`: Handles toggling between step size and number of steps options -- enabled by start - stop option. Should be implemented by child class
+* `save_data()`: Saves the sequence data
+
+---
+
+
+`class GUI.experimentWindowGui.LogChannelsTreeWidget(channels_added, item_valid, logger)`
+
+**Bases**: [PyQt6.QtWidgets.QTreeWidget]
+
+_Constructs the Log Channels Table Tree Widget and implements all its functionality_
+
+
+**Parameters for __init__ constructor:**
+
+* `channels_added` - dictionary for added channels in the table
+* `item_valid` - Callable to the item_valid method in the parent gui (ExperimentWindowGUI)
+* `logger` - [Logginf.logger](https://docs.python.org/3/library/logging.html#logger-objects)
+
+**Relevant attributes:**
+
+* `channels_added`: dictionary for added channels in the table
+    `Dictionary format: key -> Instrument Name, value -> InstrumentManager object`
+* `quantities_added`: dictionary for quantities of each added channel
+    `Dictionary format: key -> tuple (instrument_name, quantity_name)
+                       value -> QTreeWidgetItem`
+
+**Relevant methods:**
+
+* `check_item_valid(instrument_name: str, quantity_name: str)`: Returns False if the quantity already exists in this table so that it cannot be added again or elsewhere
+* `remove_quantity()`: Removes a selected quantity sequence from the Log Channels Table
+* `remove_channel(cute_name: str)`: Removes all quantity sequences related to an instrument from the Log Channels Table
+* `get_log_table_quantities()`: Provides output quantities for the Experiment DTO
 
 
