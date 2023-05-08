@@ -8,7 +8,7 @@ It consists of two windows, spread across 6 files:
 1. Create Experiment Window
 2. Experiment Runner Window
 
-Layout of Create Experiment Window:
+### Layout of Create Experiment Window:
 
 ![image](https://user-images.githubusercontent.com/93954870/236755604-27f586fa-52ec-4b45-a1bf-a2593469aea3.png)
 
