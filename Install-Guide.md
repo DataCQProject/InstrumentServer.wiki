@@ -51,7 +51,7 @@ Press any key to continue . . .
 ```
 4. Notice the `venv` in front of the command prompt. That indicates that you are inside of the `venv` python virtual environment that was just created. Leave the terminal open while proceeding to the next step. 
 
-### 4. Installing all required Python Packages (via `pip`)
+### 7. Installing all required Python Packages (via `pip`)
 * We will use `pip` to install all the packages we need. All the required packages and specific versions are specified in [requirements.txt](https://github.com/DataCQProject/InstrumentServer/blob/main/requirements.txt). 
 * Another Windows "Batch" script was written to automate this: [installPackages.bat](https://github.com/DataCQProject/InstrumentServer/blob/main/installPackages.bat)
 * (Inside of `venv` virtual environment, run `installPackages.bat`:
@@ -60,7 +60,7 @@ Press any key to continue . . .
 ```
 * This might take a while... make some ☕ and or take a break 🙂 
 
-### 7. Deploy `PostgreSQL` Database
+### 8. Deploy `PostgreSQL` Database
 * Now with docker desktop installed, we are ready to deploy the `PostgreSQL` database.
 * In Windows Command Prompt (Terminal), navigate to where `InstrumentServer` was clone and go into the `\DB` directory. 
 * There is a [docker-compose.yaml](https://github.com/DataCQProject/InstrumentServer/blob/main/DB/docker-compose.yaml) file that defines the containerized `PostgreSQL` as well as a local web application called `adminer` which can be used to manage the DB (optional, but enabled by default).
@@ -76,3 +76,5 @@ CONTAINER ID   IMAGE                  COMMAND                  CREATED       STA
 14b42997fd70   postgres:15.2-alpine   "docker-entrypoint.s…"   5 weeks ago   Up 33 minutes   0.0.0.0:5432->5432/tcp   instrument_server_db
 cb4242c9e441   adminer                "entrypoint.sh php -…"   5 weeks ago   Up 33 minutes   0.0.0.0:8080->8080/tcp   adminer_client
 ```
+
+### 9. Running Instrument Server
