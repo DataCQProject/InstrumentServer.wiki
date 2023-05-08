@@ -169,3 +169,20 @@ class CustomInstrumentManager(InstrumentManager):
 ```
 
 The `read` and `write` methods are used throughout the `InstrumentManager` and are used in methods such as `ask(msg)` and will be automatically sent to the `QuantityManager` without need to overwrite `_initialize_quantities()`. If functionality for setting/getting any quantity values needs to be changed, please see [Subclassing for QuantityManagers](https://github.com/DataCQProject/InstrumentServer/wiki/QuantityManager#subclassing). While it is possible to change the functionality with just the `InstrumentMager`, doing so would require complex functionality in the `read` and `write` methods; therefore, it is easier and better to create a custom `QuantityManager`.
+
+``` ini
+[General settings]
+
+# The name is shown in all the configuration windows
+name: Picoscope 6000 Series
+
+
+# The version string should be updated whenever changes are made to this config file
+version: 1.0
+
+# Name of folder containing the code defining a custom driver. Do not define this item
+# or leave it blank for any standard driver based on the built-in VISA interface.
+driver_path: Picoscope_6000/Picoscope_6000.py
+
+
+```
