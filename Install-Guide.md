@@ -78,7 +78,9 @@ CONTAINER ID   IMAGE                  COMMAND                  CREATED       STA
 14b42997fd70   postgres:15.2-alpine   "docker-entrypoint.s…"   5 weeks ago   Up 33 minutes   0.0.0.0:5432->5432/tcp   instrument_server_db
 cb4242c9e441   adminer                "entrypoint.sh php -…"   5 weeks ago   Up 33 minutes   0.0.0.0:8080->8080/tcp   adminer_client
 ```
-* You can also see all the containers &volumes in Docker Desktop applciaiton:
+
+* You can also see all the Docker containers & volumes in Docker Desktop application:
+
 ![image](https://user-images.githubusercontent.com/15895137/236745320-41f8458d-94c4-41ef-bb4f-6f9d56448e4b.png)
 
 ### 9. Running Instrument Server
