@@ -99,7 +99,7 @@ class MyQuantityManager(QuantityManager):
         return self.get_latest_value()
 ```
 
-In a similar fashion to subclassing InstrumentManager, users can specify the driver path of a custom module by utilizing the driver_path parameter in a .ini file. This allows the user to define the location of the driver associated with the custom module (e.g. Picoscope 6000). It is highly recommended to store the custom QuantityManager and custom InstrumentManager modules in the same Python file for optimal organization and ease of access.
+In a similar fashion to subclassing InstrumentManager, users can specify the driver path of a custom module by utilizing the `driver_path` parameter in a .ini file. This allows the user to define the location of the driver associated with the custom module (e.g. Picoscope 6000). It is highly recommended to store the custom QuantityManager and custom InstrumentManager modules in the same Python file for optimal organization and ease of access.
 
 ``` ini
 [General settings]
