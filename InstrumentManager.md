@@ -68,13 +68,13 @@ Queries and returns current value of Quantity manager with name `quantity`.
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Sets the value of the Quantity manager with name `quantity` to `value`.
 
-`read_values() -> str` \
+`read_values(format: obj) -> str` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Reads a list of floating point values from the instrument.
 
 `ask_for_values(msg: str, format: obj) -> str` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Sends a string message to the instrument and reads a list of floating point values from the instrument.
 
 `clear() -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
