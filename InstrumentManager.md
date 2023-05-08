@@ -118,21 +118,29 @@ Queries instrument for model ID and compares to models listed in driver.
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Initializes instrument timeout, termination character, end of message, and query error using data in self._driver['VISA'].
 
-`_intialize_serial_settings(None) -> None` \
+`_set_visa_settings_in_visa_resource(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Sets Instrument settings for VISA instruments.
+
+`_initialize_serial_settings(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Initializes Instrument baud rate, data bits, and stop bits using data in self._driver['VISA'].
+
+`_set_serial_settings_in_visa_resource(None) -> None` \
+&nbsp;&nbsp;&nbsp;&nbsp; 
+Sets Instrument settings for serial instruments.
 
 `_initialize_quantities(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Initializes Instrument string true and false using data in self._driver['VISA'].
 
 `_startup(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Sends relevant start up commands to instrument.
 
 `_is_serial_instrument(None) -> None` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
-Place Holder.
+Checks if the instrument uses serial to communicate.
 
 # Subclassing
 
