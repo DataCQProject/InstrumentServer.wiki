@@ -36,6 +36,10 @@ All fields in the [quantity section of the driver](https://github.com/DataCQProj
 
 `str_false`: string value that the instrument recognizes as `True` as defined in the VISA Settings in the driver.
 
+`linked_quantity_get`: `QuantityManager` that this `QuantityManager` will call for any `get_value` if not `None`
+
+`linked_quantity_set`: `QuantityManager` that this `QuantityManager` will call for any `set_value` if not `None`
+
 
 ## Private Fields
 
