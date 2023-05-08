@@ -92,7 +92,7 @@ Sends a trigger signal to the instrument to initiate a measurement or an acquisi
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Reads raw binary data from the instrument.
 
-`get_visible_quantities() -> None` \
+`get_visible_quantities() -> list[QuantityManager]` \
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Returns a list of all visible quantities.
 
