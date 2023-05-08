@@ -13,7 +13,7 @@ The QuantityManager class contains the basic functionality to update and retriev
 * `write_method`: Method used to write to the instrument. In the default InstrumentManager, this is `InstrumentManager.write(msg)`
 * `read_method`: Method used to read from the instrument. In the default InstrumentManager, this is `InstrumentManager.read()`
 * `str_true`: The string value that the instrument understands as `True` as defined in the [driver](https://github.com/DataCQProject/InstrumentServer/wiki/Drivers)
-* `str_true`: The string value that the instrument understands as `False` as defined in the [driver](https://github.com/DataCQProject/InstrumentServer/wiki/Drivers)
+* `str_false`: The string value that the instrument understands as `False` as defined in the [driver](https://github.com/DataCQProject/InstrumentServer/wiki/Drivers)
 * `logger`: [Logging.logger](https://docs.python.org/3/library/logging.html#logger-objects) 
 
 
