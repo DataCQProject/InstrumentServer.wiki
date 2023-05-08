@@ -136,4 +136,24 @@ Place Holder.
 
 # Subclassing
 
-The class, as-is, can communicate with (most) instruments that support the VISA interface. 
+The class, as-is, can communicate with (most) instruments that support the VISA interface. The InstrumentManager uses PyVisa to communicate with VISA instruments. It uses PyVisa's [`ResourceManager`](https://pyvisa.readthedocs.io/en/latest/api/resourcemanager.html) to instantiate a PyVisa [`Instrument`](https://pyvisa.readthedocs.io/en/1.5-docs/instruments.html) to communicate with an instrument. For most instances, users will subclass the `InstrumentManager` because the the instrument does not support the VISA protocol. The most basic subclassing for non-VISA instruments will override `_initialize_instrument(connection)`. `read()`, and `write(msg)` will need to be overwritten if the instrument object does not use the same formatting as PyVisa's `Instrument.write(msg)` and `Instrument.read()`.
+
+``` Python
+class CustomInstrumentManager(InstrumentManager):
+    # Constructor will call at run-time
+    def _initialize_instrument(self, connection):
+        self._instrument = self._create_connection(connection)
+
+    # custom method implemented by user to create connection using any protocol
+    def _create_connection(self, connection):
+        ...
+        return instrument_connection
+
+    def write(self, msg):
+        self._instrument.write_method(msg)
+
+    def read(self):
+        return self._instrument.read_method()
+```
+
+The `read` and `write` methods are used throughout the `InstrumentManager` and are used in methods such as `ask(msg)` and will be automatically sent to the `QuantityManager` without need to overwrite `_initialize_quantities()`. If functionality for setting/getting any quantity values needs to be changed, please see [Subclassing for QuantityManagers](https://github.com/DataCQProject/InstrumentServer/wiki/QuantityManager#subclassing). While it is possible to change the functionality with just the `InstrumentMager`, doing so would require complex functionality in the `read` and `write` methods; therefore, it is easier and better to create a custom `QuantityManager`
