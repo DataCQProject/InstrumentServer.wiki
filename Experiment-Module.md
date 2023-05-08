@@ -2,6 +2,8 @@ _This section contains the documentation on the Experiment Module and all its co
 
 _This page contains an overview of the windows and modules in the Experiment Module._
 
+## 
+
 The Experiment Module is designed to create an experiment with connected instruments and run the experiment. It is accessed from the Instrument Server main window using the "Create Experiment" button.
 
 It consists of two windows, spread across 6 files:
@@ -16,15 +18,7 @@ It consists of two windows, spread across 6 files:
 
 ![image](https://user-images.githubusercontent.com/93954870/236771475-d79007d9-3c83-40e8-8462-a58a3e87c085.png)
 
-
-
-
-
-
-
-
-
-
+## 
 
 ### File structure of the Experiment Module:
 
