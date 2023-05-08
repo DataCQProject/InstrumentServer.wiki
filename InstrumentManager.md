@@ -108,6 +108,10 @@ Sets default value for given quantity.
 &nbsp;&nbsp;&nbsp;&nbsp; 
 Updates visibility of all quantities to given value whose state_quant is the quantity_changed.
 
+`link_quantity(quantity: str, link_to: QuantityManager, link_set: bool, link_get: bool)` \
+&nbsp;&nbsp;&nbsp;&nbsp;
+Links the `quantity` to another `QuantityManager` for any set or get if the corresponding `link_set` or `link_get` is `True`
+
 ## Private Methods
 
 `_initialize_instrument(connection: str) -> None` \
