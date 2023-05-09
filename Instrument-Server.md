@@ -10,6 +10,10 @@ The Instrument Server Window automatically pops-up when the application is start
 
 ### Adding a new instrument
 
-To add a new instrument, click on `Add`. The following window will pop-up on the screen: 
+* To add a new instrument, click on `Add`. The following dialog will pop-up on the screen: 
 ![Add New Instrument GUI](https://user-images.githubusercontent.com/15895137/236996249-b30b5a06-b29a-4d92-babc-3f85c0d76e30.jpg)
 
+* When adding a serial instrument, an optional "Baud Rate" field will appear. This gives you the option to override the `baud_rate` specified in the driver `.ini` file. If the "Baud Rate" field is left blank, the value from the Driver `.ini` file will be used.
+
+
+![Add Serial Instrument](https://user-images.githubusercontent.com/15895137/236997436-e107c962-df84-436e-9a83-2ef6cbc21ebd.jpg)
