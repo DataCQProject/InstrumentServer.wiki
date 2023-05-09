@@ -15,5 +15,7 @@ The Instrument Server Window automatically pops-up when the application is start
 
 * When adding a serial instrument, an optional "Baud Rate" field will appear. This gives you the option to override the `baud_rate` specified in the driver `.ini` file. If the "Baud Rate" field is left blank, the value from the Driver `.ini` file will be used.
 
-
 ![Add Serial Instrument](https://user-images.githubusercontent.com/15895137/236997436-e107c962-df84-436e-9a83-2ef6cbc21ebd.jpg)
+
+### Connecting to instruments
+* After adding an instrument, you can try connecting to it by either double-clicking on the instrument in the table, or clicking on "Connect" with the instrument selected. This will construct a `InstrumentManager` for the instrument and attempt a connection. If the connection was successful, the 🔴 will change to a 🟢. This connected instrument can now we used in experiments!
