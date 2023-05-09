@@ -65,7 +65,7 @@ Press any key to continue . . .
 ### 8. Deploy `PostgreSQL` Database
 * Now with docker desktop installed, we are ready to deploy the `PostgreSQL` database.
 * In Windows Command Prompt (Terminal), navigate to where `InstrumentServer` was clone and go into the `\DB` directory. 
-* There is a [docker-compose.yaml](https://github.com/DataCQProject/InstrumentServer/blob/main/DB/docker-compose.yaml) file that defines the containerized `PostgreSQL` as well as a local web application called `adminer` which can be used to manage the DB (optional, but enabled by default).
+* There is a [docker-compose.yaml](https://github.com/DataCQProject/InstrumentServer/blob/main/DB/docker-compose.yaml) file that defines the containerized `PostgreSQL` as well as a local web application called `adminer` which can be used to manage the DB (optional, but enabled by default). It also sets up a Docker Volume called `db_pgdata` which will be used for DB storage (persistence). 
 * In the same directory as `docker-compose.yaml`, run the following command to deploy the DB: 
 
 ```
